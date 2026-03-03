@@ -1,7 +1,5 @@
 # Bem vindo ao Projeto da Landing page do Inito
 
-# InitoBot Landing Page
-
 Landing page oficial do InitoBot, construída com Angular moderno (Standalone Components), com foco em performance, escalabilidade e experiência visual consistente com o design idealizado por **Jeferson Braine Leal** (Fundador da Iniciando.dev).
 
 ## Objetivos
